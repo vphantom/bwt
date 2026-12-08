@@ -4,7 +4,7 @@
 
 Inspired by the basic principles of JSON Web Tokens, but with an explicit requirement for server-side information in order to guarantee timely logouts, all in a format compact enough to use in e-mail verification links and cookies.
 
-BWT authenticates users. It does not provide CSRF protection, request authorization, form integrity, clickjacking protection, or replay protection for full session cookies. Applications using BWT in cookies must implement their own web security controls.
+BWT authenticates users. It does not provide request authorization, form integrity, clickjacking protection, or replay protection for full session cookies. Applications using BWT in cookies must implement their own web security controls.
 
 ## Test Vectors
 
